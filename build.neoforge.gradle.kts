@@ -1,6 +1,7 @@
 plugins {
     id("net.neoforged.moddev") version "2.0.147"
     id("neoforge-mutex")
+    id("me.modmuss50.mod-publish-plugin") version "2.2.1"
 }
 
 version = "${property("mod.version")}+${sc.current.version}"
@@ -108,4 +109,7 @@ tasks {
         from(jar.flatMap { it.archiveFile }, named<Jar>("sourcesJar").flatMap { it.archiveFile })
         into(rootProject.layout.buildDirectory.file("libs/${project.property("mod.version")}"))
     }
+
+    val compatibleVersions: List<String> = sc.properties.rawOrNull("mod", "mc_releases")
+        ?.asList().orEmpty().map { it.toString() }
 }

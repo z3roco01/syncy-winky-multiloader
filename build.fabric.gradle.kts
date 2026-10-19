@@ -1,6 +1,7 @@
 plugins {
     // This plugin applies the correct loom variant based on the Minecraft version
     id("dev.kikugie.loom-back-compat")
+    id("me.modmuss50.mod-publish-plugin") version "2.2.1"
 }
 
 // DO NOT set group = ...!
@@ -119,4 +120,7 @@ tasks {
         from(loomx.modJar.flatMap { it.archiveFile }, loomx.modSourcesJar.flatMap { it.archiveFile })
         into(rootProject.layout.buildDirectory.file("libs/${project.property("mod.version")}"))
     }
+
+    val compatibleVersions: List<String> = sc.properties.rawOrNull("mod", "mc_releases")
+        ?.asList().orEmpty().map { it.toString() }
 }

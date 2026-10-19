@@ -7,9 +7,7 @@ import net.minecraft.client.Options;
 import net.minecraft.server.packs.repository.Pack;
 import net.minecraft.server.packs.repository.PackRepository;
 
-import java.io.File;
-import java.io.FileWriter;
-import java.io.IOException;
+import java.io.*;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.util.ArrayList;
@@ -50,11 +48,11 @@ public class ResourcePackUtil {
 
     // saves loaded packs to instance specific file
     private static void saveResourcePacks() throws IOException {
-        FileWriter packsWriter = new FileWriter(resourcePacksFilePath);
+        PrintWriter packsWriter = new PrintWriter(new FileOutputStream(new File(resourcePacksFilePath)));
 
         for(String pack : appliedResourcePacks) {
-            packsWriter.write(pack);
-            packsWriter.write(",");
+            packsWriter.print(pack);
+            packsWriter.print(",");
         }
 
         packsWriter.flush();

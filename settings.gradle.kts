@@ -7,6 +7,7 @@ pluginManagement {
         maven("https://maven.kikugie.dev/releases") { name = "KikuGie Releases" }
         maven("https://maven.kikugie.dev/snapshots") { name = "KikuGie Snapshots" }
         maven("https://maven.parchmentmc.org") { name = "ParchmentMC" }
+        maven("https://maven.firstdark.dev/releases") { name = "ModPublisher" }
     }
 }
 
@@ -38,16 +39,14 @@ stonecutter {
             for (loader in loaders) version("$project-$loader", version).buildscript("build.$loader.gradle.kts")
         }
 
-        // See https://stonecutter.kikugie.dev/wiki/start/#choosing-minecraft-versions
+        // lts versions
         match("1.18.2", "fabric", "forge")
-        match("1.19.2", "fabric", "forge")
         match("1.20.1", "fabric", "forge")
         match("1.21.1", "fabric", "neoforge")
         match("26.2", "fabric", "neoforge")
 
         // gets removed and replaced with each new verision, not continousily kept up
         match("26.3", "fabric", "neoforge")
-        match("26.1", "fabric", "neoforge")
         vcsVersion = "26.2-fabric"
     }
 }

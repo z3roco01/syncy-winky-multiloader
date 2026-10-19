@@ -2,10 +2,12 @@
 mod.id = "syncywinky"
 mod.name = "Syncy Winky"
 mod.group = "z3roco01.syncywinky"
-mod.version = "2.0.0"
+mod.version = "2.0.1"
 
 deps.fabric_loader = "0.19.3"
 loomx.loom_version = "1.17-SNAPSHOT"
+mod.curseid = ""
+mod.modrinthid = "syncy-winky"
 
 ["1.18.2"]
 mod.mc_releases = ["1.18", "1.18.1", "1.18.2"]
@@ -17,17 +19,6 @@ deps.fabric_api = "0.77.0+1.18.2"
 [forge."1.18.2"]
 mod.mc_compat = "[1.18, 1.18.2]"
 deps.forge = "1.18.2-40.3.0"
-
-["1.19.2"]
-mod.mc_releases = ["1.19", "1.19.1", "1.19.2"]
-
-[fabric."1.19.2"]
-mod.mc_compat = ">=1.19 <=1.19.2"
-deps.fabric_api = "0.77.0+1.19.2"
-
-[forge."1.19.2"]
-mod.mc_compat = "[1.19, 1.19.2]"
-deps.forge = "1.19.2-43.5.0"
 
 ["1.20.1"]
 mod.mc_releases = ["1.20", "1.20.1", "1.20.2", "1.20.3", "1.20.4", "1.20.5", "1.20.6"]
@@ -53,19 +44,6 @@ deps.fabric_api = "0.116.15+1.21.1"
 [neoforge."1.21.1"]
 mod.mc_compat = "[1.21, 1.21.11]"
 deps.neo_loader = "21.1.248"
-
-["26.1"]
-mod.mc_releases = ["26.1", "26.1.1", "26.1.2"]
-
-
-[fabric."26.1"]
-mod.mc_compat = ">=26.1 <26.2"
-deps.fabric_api = "0.145.1+26.1"
-
-
-[neoforge."26.1"]
-mod.mc_compat = "[26.1, 26.1.2]"
-deps.neo_loader = "26.1.2.109"
 
 ["26.2"]
 mod.mc_releases = ["26.2"]

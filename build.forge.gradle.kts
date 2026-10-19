@@ -1,5 +1,6 @@
 plugins {
     id("net.neoforged.moddev.legacyforge") version "2.0.147"
+    id("me.modmuss50.mod-publish-plugin") version "2.2.1"
 }
 
 val minecraft = sc.current.version
@@ -154,6 +155,9 @@ tasks {
         into(rootProject.layout.buildDirectory.file("libs/${project.property("mod.version")}"))
         dependsOn("build")
     }
+
+    val compatibleVersions: List<String> = sc.properties.rawOrNull("mod", "mc_releases")
+        ?.asList().orEmpty().map { it.toString() }
 }
 
 

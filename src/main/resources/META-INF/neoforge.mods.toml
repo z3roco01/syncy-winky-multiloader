@@ -14,7 +14,7 @@ description = "Syncs your game settings across all instacnes !"
 logoFile = "assets/syncywinky/icon.png"
 iconFile = "assets/syncywinky/icon.png"
 #displayURL = "..."
-#issueTrackerUrl = "..."
+issueTrackerUrl = "https://github.com/z3roco01/syncy-winky-multiloader/issues"
 
 [[mixins]]
 config = "syncywinky.mixins.json"
