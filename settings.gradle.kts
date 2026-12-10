@@ -46,7 +46,7 @@ stonecutter {
         match("26.2", "fabric", "neoforge")
 
         // gets removed and replaced with each new verision, not continousily kept up
-        match("26.3", "fabric", "neoforge")
+        match("26.4", "fabric", "neoforge")
         vcsVersion = "26.2-fabric"
     }
 }
